@@ -2,7 +2,7 @@
 I am Raúl Talavera, a Data Science student.
 Here, I keep my data analysis projects.
 
-## Proyectos
+## Projects
 
-## Contacto
+## Contact
 rauletalavera07@gmail.com
