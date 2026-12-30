@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+# Para abrir o re-ejecutar analisis_ventas.ipynb:
+jupyter>=1.0
+nbclient>=0.8
+nbformat>=5.9
